@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xeta Solutions | Events & Policies</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        html { scroll-behavior: smooth; }
+        /* Smooth fade transition between pages */
+        .page-view {
+            animation: fadeIn 0.3s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased min-h-screen flex flex-col">
+
+    <!-- Global Header -->
+    <header class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#home" class="flex items-center gap-3 hover:opacity-80 transition">
+                <img src="https://res.cloudinary.com/djdwpjm7x/image/upload/v1771001520/Xeta_Header_wfw12w.png" 
+                     alt="Xeta Solutions" 
+                     class="h-10 md:h-12 object-contain"
+                     onerror="this.src='https://via.placeholder.com/150x40?text=XETA'">
+            </a>
+            <nav class="hidden md:flex gap-6 text-sm font-medium text-gray-600">
+                <a href="#home" class="hover:text-blue-600 transition">Events</a>
+                <a href="mailto:support@xetasolutions.com" class="hover:text-blue-600 transition">Contact Support</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN APP CONTAINER -->
+    <main class="flex-grow">
+
+        <!-- ========================================== -->
+        <!-- VIEW: HOME (EVENT PORTAL)                  -->
+        <!-- ========================================== -->
+        <div id="view-home" class="page-view hidden">
+            
+            <!-- Hero Section -->
+            <section class="bg-slate-900 text-white py-20 px-4 relative overflow-hidden">
+                <div class="absolute inset-0 opacity-20 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+                <div class="max-w-4xl mx-auto text-center relative z-10">
+                    <h1 class="text-4xl md:text-6xl font-bold tracking-tight mb-6">Discover the Future of Tech</h1>
+                    <p class="text-lg md:text-xl text-slate-300 mb-10 max-w-2xl mx-auto">Join Xeta Solutions for exclusive masterclasses, hackathons, and industry summits. Elevate your skills and network with top professionals.</p>
+                    <a href="#events-list" class="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white px-8 py-4 rounded-full font-semibold transition shadow-lg hover:shadow-blue-500/30">
+                        View Upcoming Events <i data-lucide="arrow-down" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Event Listings -->
+            <section id="events-list" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+                <div class="flex justify-between items-end mb-10 border-b border-gray-200 pb-4">
+                    <h2 class="text-3xl font-bold text-gray-900">Featured Events</h2>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Event Card 1 -->
+                    <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition flex flex-col">
+                        <div class="h-48 bg-slate-800 relative flex items-center justify-center">
+                            <i data-lucide="monitor-play" class="w-16 h-16 text-slate-600"></i>
+                            <div class="absolute top-4 right-4 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full">Virtual</div>
+                        </div>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <p class="text-blue-600 font-semibold text-sm mb-2">Nov 12, 2026 • 10:00 AM IST</p>
+                            <h3 class="text-xl font-bold text-gray-900 mb-3">AI & Machine Learning Masterclass</h3>
+                            <p class="text-gray-600 text-sm mb-6 flex-grow">A deep dive into implementing generative AI models for enterprise applications. Suitable for intermediate developers.</p>
+                            <div class="flex items-center justify-between mt-auto border-t border-gray-100 pt-4">
+                                <span class="text-2xl font-bold text-gray-900">₹1,499</span>
+                                <button class="px-5 py-2 bg-gray-900 text-white rounded-lg text-sm font-medium hover:bg-gray-800 transition" onclick="alert('Razorpay Checkout Integration Placeholder')">Register Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Event Card 2 -->
+                    <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition flex flex-col">
+                        <div class="h-48 bg-slate-800 relative flex items-center justify-center">
+                            <i data-lucide="users" class="w-16 h-16 text-slate-600"></i>
+                            <div class="absolute top-4 right-4 bg-purple-600 text-white text-xs font-bold px-3 py-1 rounded-full">In-Person</div>
+                        </div>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <p class="text-blue-600 font-semibold text-sm mb-2">Dec 05, 2026 • Hyderabad</p>
+                            <h3 class="text-xl font-bold text-gray-900 mb-3">Xeta Web3 Summit 2026</h3>
+                            <p class="text-gray-600 text-sm mb-6 flex-grow">Join 500+ attendees for a full-day summit on blockchain architecture, smart contracts, and decentralized finance.</p>
+                            <div class="flex items-center justify-between mt-auto border-t border-gray-100 pt-4">
+                                <span class="text-2xl font-bold text-gray-900">₹3,999</span>
+                                <button class="px-5 py-2 bg-gray-900 text-white rounded-lg text-sm font-medium hover:bg-gray-800 transition" onclick="alert('Razorpay Checkout Integration Placeholder')">Register Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+
+        <!-- ========================================== -->
+        <!-- VIEW: TERMS & CONDITIONS                   -->
+        <!-- ========================================== -->
+        <div id="view-terms" class="page-view hidden py-16 px-4">
+            <div class="max-w-3xl mx-auto bg-white p-8 md:p-12 rounded-2xl shadow-sm border border-gray-200">
+                <a href="#home" class="inline-flex items-center text-sm text-blue-600 hover:text-blue-800 mb-8 font-medium">
+                    <i data-lucide="arrow-left" class="w-4 h-4 mr-1"></i> Back to Events
+                </a>
+                <h1 class="text-3xl font-bold text-gray-900 mb-6">Terms & Conditions</h1>
+                <div class="prose prose-slate max-w-none text-gray-600">
+                    <p><strong>Last Updated: April 2026</strong></p>
+                    <p>Welcome to Xeta Solutions. These terms and conditions outline the rules and regulations for the use of Xeta Solutions' Website and Event Services.</p>
+                    
+                    <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">1. Event Registration</h3>
+                    <p>By registering for any event organized by Xeta Solutions, you agree to provide accurate, current, and complete information as prompted by the registration form. We reserve the right to refuse service, terminate accounts, or cancel orders in our sole discretion.</p>
+                    
+                    <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">2. Payment & Pricing</h3>
+                    <p>Payments for event tickets or sponsorships must be made through our authorized payment gateway (Razorpay). Your registration is not confirmed until full payment is received. Prices are subject to change without notice.</p>
+                    
+                    <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">3. Code of Conduct</h3>
+                    <p>Participants are expected to behave professionally. Xeta Solutions reserves the right to remove any participant from an event for inappropriate behavior, harassment, or violation of venue rules without a refund.</p>
+                    
+                    <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">4. Intellectual Property</h3>
+                    <p>The materials provided during the event (slides, code snippets, videos) are the property of Xeta Solutions or its speakers and may not be reproduced, republished, or distributed without prior written consent.</p>
+                    
+                    <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">5. Limitation of Liability</h3>
+                    <p>Xeta Solutions shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your participation in our events, including but not limited to loss of profits, data, or other intangibles.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- VIEW: PRIVACY POLICY                       -->
+        <!-- ========================================== -->
+        <div id="view-privacy" class="page-view hidden py-16 px-4">
+            <div class="max-w-3xl mx-auto bg-white p-8 md:p-12 rounded-2xl shadow-sm border border-gray-200">
+                <a href="#home" class="inline-flex items-center text-sm text-blue-600 hover:text-blue-800 mb-8 font-medium">
+                    <i data-lucide="arrow-left" class="w-4 h-4 mr-1"></i> Back to Events
+                </a>
+                <h1 class="text-3xl font-bold text-gray-900 mb-6">Privacy Policy</h1>
+                <div class="prose prose-slate max-w-none text-gray-600">
+                    <p><strong>Last Updated: April 2026</strong></p>
+                    <p>Your privacy is important to us. It is Xeta Solutions' policy to respect your privacy regarding any information we may collect from you across our website and during event registration.</p>
+                    
+                    <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">1. Information We Collect</h3>
+                    <p>We collect personal information such as name, email address, phone number, organization details, and payment information solely for the purpose of event coordination, ticket processing, and communication.</p>
+                    
+                    <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">2. How We Use Information</h3>
+                    <ul class="list-disc pl-5 mt-2 space-y-1">
+                        <li>To provide and maintain our event services.</li>
+                        <li>To notify you about changes to our schedule or venues.</li>
+                        <li>To process payments securely via Razorpay.</li>
+                        <li>To provide customer support and respond to inquiries.</li>
+                    </ul>
+                    
+                    <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">3. Data Security</h3>
+                    <p>We use commercially acceptable means to protect your personal data. Payment processing is handled entirely by Razorpay, and we do not store your credit card or UPI details on our servers.</p>
+                    
+                    <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">4. Third-Party Sharing</h3>
+                    <p>We do not sell or share your personal data with third parties for marketing purposes. We may share necessary details (like your name) with event venues for security clearance.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- VIEW: REFUND & CANCELLATION                -->
+        <!-- ========================================== -->
+        <div id="view-refund" class="page-view hidden py-16 px-4">
+            <div class="max-w-3xl mx-auto bg-white p-8 md:p-12 rounded-2xl shadow-sm border border-gray-200">
+                <a href="#home" class="inline-flex items-center text-sm text-blue-600 hover:text-blue-800 mb-8 font-medium">
+                    <i data-lucide="arrow-left" class="w-4 h-4 mr-1"></i> Back to Events
+                </a>
+                <h1 class="text-3xl font-bold text-gray-900 mb-6">Refund & Cancellation Policy</h1>
+                <div class="prose prose-slate max-w-none text-gray-600">
+                    <p>We understand that plans can change. Below are the standard terms for cancellations and refunds for Xeta Solutions events.</p>
+                    
+                    <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">1. Cancellation by Participant</h3>
+                    <ul class="list-disc pl-5 mt-2 space-y-2">
+                        <li><strong>15+ days before event:</strong> 100% refund (minus a 5% payment gateway transaction fee).</li>
+                        <li><strong>7-14 days before event:</strong> 50% refund.</li>
+                        <li><strong>Less than 7 days before event:</strong> No refunds will be issued.</li>
+                    </ul>
+                    
+                    <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">2. Cancellation by Xeta Solutions</h3>
+                    <p>In the unlikely event that Xeta Solutions cancels an event due to unforeseen circumstances, participants will receive a 100% full refund of the registration fee. We are not responsible for covering any external costs (travel, hotel) incurred by attendees.</p>
+                    
+                    <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">3. Refund Processing Time</h3>
+                    <p>Approved refunds will be processed and credited back to the original payment method (Credit Card, Debit Card, Net Banking, or UPI) within <strong>7 to 10 working days</strong>.</p>
+                    
+                    <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">4. Ticket Transfers</h3>
+                    <p>If you cannot attend, you may transfer your ticket to a colleague or friend at no extra charge. You must notify us via email at least 48 hours before the event starts to update the registration details.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- VIEW: SHIPPING & DELIVERY                  -->
+        <!-- ========================================== -->
+        <div id="view-shipping" class="page-view hidden py-16 px-4">
+            <div class="max-w-3xl mx-auto bg-white p-8 md:p-12 rounded-2xl shadow-sm border border-gray-200">
+                <a href="#home" class="inline-flex items-center text-sm text-blue-600 hover:text-blue-800 mb-8 font-medium">
+                    <i data-lucide="arrow-left" class="w-4 h-4 mr-1"></i> Back to Events
+                </a>
+                <h1 class="text-3xl font-bold text-gray-900 mb-6">Shipping & Delivery Policy</h1>
+                <div class="prose prose-slate max-w-none text-gray-600">
+                    <p>As Xeta Solutions primarily provides event ticketing and digital access, this Shipping & Delivery policy pertains to the delivery of digital assets and event entry credentials.</p>
+                    
+                    <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">1. Digital Ticket Delivery</h3>
+                    <p>Upon successful completion of payment through our payment gateway, event tickets, QR codes, and/or virtual meeting links will be delivered immediately to the email address provided during registration. In rare cases of server delay, please allow up to 24 hours.</p>
+                    
+                    <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">2. Physical Merchandise (If Applicable)</h3>
+                    <p>If a specific event includes the shipment of physical kits, swags, or merchandise to your address, delivery will take place within <strong>7 to 10 working days</strong> via our courier partners. Tracking details will be shared via email once dispatched.</p>
+                    
+                    <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">3. On-Site Pickups</h3>
+                    <p>For in-person events, physical ID badges, lanyards, and event materials are not shipped in advance. They must be collected on-site at the event registration desk upon presentation of your digital ticket or Government ID.</p>
+                    
+                    <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">4. Support Contact</h3>
+                    <p>If you do not receive your digital ticket or confirmation email within 24 hours of a successful payment, please contact our support team immediately at <strong>support@xetasolutions.com</strong> with your transaction ID.</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="bg-white border-t border-gray-200 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div>
+                    <img src="https://res.cloudinary.com/djdwpjm7x/image/upload/v1771001520/Xeta_Header_wfw12w.png" alt="Xeta Solutions" class="h-8 grayscale opacity-70 mb-4">
+                    <p class="text-sm text-gray-500">Empowering tech professionals through world-class events.</p>
+                </div>
+                
+                <!-- Mandatory Policy Links for Payment Gateway -->
+                <div class="flex flex-wrap justify-center gap-4 text-sm font-medium">
+                    <a href="#terms" class="px-4 py-2 bg-gray-50 hover:bg-gray-100 text-gray-700 rounded-lg border border-gray-200 transition">Terms & Conditions</a>
+                    <a href="#privacy" class="px-4 py-2 bg-gray-50 hover:bg-gray-100 text-gray-700 rounded-lg border border-gray-200 transition">Privacy Policy</a>
+                    <a href="#refund" class="px-4 py-2 bg-gray-50 hover:bg-gray-100 text-gray-700 rounded-lg border border-gray-200 transition">Refund & Cancellation</a>
+                    <a href="#shipping" class="px-4 py-2 bg-gray-50 hover:bg-gray-100 text-gray-700 rounded-lg border border-gray-200 transition">Shipping & Delivery</a>
+                </div>
+            </div>
+            <div class="border-t border-gray-100 mt-8 pt-8 flex flex-col md:flex-row items-center justify-between text-xs text-gray-400">
+                <p>&copy; 2026 Xeta Solutions. All rights reserved.</p>
+                <p class="mt-2 md:mt-0">Contact: support@xetasolutions.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize Icons and Router -->
+    <script>
+        lucide.createIcons();
+
+        // Simple Router to act as separate pages
+        function handleRoute() {
+            // Get current hash, default to 'home'
+            let hash = window.location.hash || '#home';
+            
+            // Map the hash to the view ID
+            let viewId = 'view-' + hash.replace('#', '');
+            
+            // Hide all views
+            const views = document.querySelectorAll('.page-view');
+            views.forEach(view => {
+                view.classList.add('hidden');
+            });
+            
+            // Show the requested view, or fallback to home
+            const targetView = document.getElementById(viewId);
+            if (targetView) {
+                targetView.classList.remove('hidden');
+            } else {
+                document.getElementById('view-home').classList.remove('hidden');
+                history.replaceState(null, null, ' '); // clear invalid hash
+            }
+
+            // Scroll to top on page change
+            window.scrollTo({ top: 0, behavior: 'instant' });
+        }
+
+        // Listen for URL changes
+        window.addEventListener('hashchange', handleRoute);
+        
+        // Handle initial load
+        window.addEventListener('DOMContentLoaded', handleRoute);
+    </script>
+</body>
+</html>
